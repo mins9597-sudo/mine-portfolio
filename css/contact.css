@@ -1,0 +1,183 @@
+/* =========================================================
+   Contact 페이지 (1920 × 5031 시안 기준)
+   ========================================================= */
+body.theme-contact { background: #e9e2f2; }
+
+/* 영상이 어두운 동안 헤더는 흰색, 영상이 끝나면 남색으로 */
+.site-header.on-dark .nav-link { color: #fff; }
+.site-header .nav-link { transition: color .8s ease; }
+
+.contact {
+  position: relative;
+  width: calc(1920 * var(--u));
+  height: calc(5031 * var(--u));
+  overflow: hidden;
+  color: var(--ink);
+}
+.contact > * { position: absolute; }
+.contact-bg { left: 0; top: 0; width: 100%; height: calc(4866 * var(--u)); user-select: none; }
+.contact .site-footer { top: calc(4866 * var(--u)); }
+
+.hand {
+  font-family: var(--font-hand);
+  font-weight: 400;
+  font-size-adjust: cap-height 0.62;
+  line-height: 1;
+  text-box: trim-both cap alphabetic;
+  color: #1f1d36;
+}
+
+/* ===== 배너 ===== */
+.banner { left: 0; top: 0; width: 100%; height: calc(1080 * var(--u)); }
+.banner > * { position: absolute; }
+.banner-video {
+  inset: 0; width: 100%; height: 100%;
+  object-fit: cover;
+  transition: opacity 1.4s ease;
+}
+.banner.is-done .banner-video { opacity: 0; }
+.banner-title {
+  left: 0; right: 0; top: calc(560 * var(--u));
+  text-align: center;
+  font-size: calc(90 * var(--u));
+  color: #22203a;
+  letter-spacing: calc(1 * var(--u));
+}
+.banner-sub {
+  left: 0; right: 0; top: calc(648 * var(--u));
+  text-align: center;
+  font-size: calc(32 * var(--u)); font-weight: 400;
+  color: #3b394c; letter-spacing: calc(-.3 * var(--u));
+}
+.banner-title, .banner-sub {
+  opacity: 0; transform: translateY(calc(24 * var(--u)));
+  transition: opacity 1.2s ease, transform 1.4s cubic-bezier(.22, .8, .25, 1);
+}
+.banner-sub { transition-delay: .25s; }
+.banner.is-done .banner-title,
+.banner.is-done .banner-sub { opacity: 1; transform: none; }
+.banner.is-done .banner-title { transition-delay: .5s; }
+.banner.is-done .banner-sub { transition-delay: .8s; }
+
+/* ===== MY Next Step ===== */
+.next { inset: 0; pointer-events: none; }
+.next > * { position: absolute; }
+.next-title {
+  left: calc(170 * var(--u)); top: calc(1360 * var(--u));
+  font-size: calc(145 * var(--u));
+  white-space: nowrap;
+}
+.next-sub {
+  left: calc(166 * var(--u)); top: calc(1496 * var(--u));
+  font-size: calc(34 * var(--u)); font-weight: 600; letter-spacing: calc(-.5 * var(--u));
+  color: #262438;
+}
+
+/* 빛의 선 */
+.next-line { left: 0; top: 0; width: 100%; height: calc(4866 * var(--u)); overflow: visible; }
+.next-path {
+  fill: none;
+  stroke: url(#lineGrad);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+.next-path--glow { stroke-width: 7; opacity: .55; filter: url(#lineGlow); }
+
+/* 진주 */
+.pearl-step {
+  left: calc((var(--cx) - var(--d) / 2) * var(--u));
+  top: calc((var(--cy) - var(--d) / 2) * var(--u));
+  width: calc(var(--d) * var(--u));
+  height: calc(var(--d) * var(--u));
+}
+.pearl-step i {
+  position: absolute; inset: 0;
+  background: url("../assets/contact/pearl-480.png") center / contain no-repeat;
+  filter: drop-shadow(0 calc(6 * var(--u)) calc(10 * var(--u)) rgba(120, 100, 170, .18));
+  opacity: 0;
+  transform: scale(.2);
+  transition: opacity .6s ease, transform 1s cubic-bezier(.22, 1.2, .36, 1);
+}
+
+/* 단계 텍스트 */
+.step {
+  left: calc(var(--x) * var(--u));
+  top: calc(var(--cap) * var(--u));
+  white-space: nowrap;
+  opacity: 0; transform: translateY(calc(26 * var(--u)));
+  transition: opacity 1s ease, transform 1.2s cubic-bezier(.22, .8, .25, 1);
+}
+.step h3 { font-size: calc(87 * var(--u)); color: #1d1b30; }
+.step strong {
+  display: block; margin-top: calc(34 * var(--u));
+  font-size: calc(30 * var(--u)); font-weight: 700; letter-spacing: calc(-.5 * var(--u));
+  line-height: 1; color: #1f1d2e;
+}
+.step p {
+  margin-top: calc(14 * var(--u));
+  font-size: calc(26 * var(--u)); font-weight: 400; line-height: calc(36 * var(--u));
+  letter-spacing: calc(-.3 * var(--u)); color: #a69cbb;
+}
+
+/* 재생 순서 : 빛의 선이 지나가는 순간 그 자리에서 진주가 맺힘
+   선은 3.6초 동안 일정한 속도로 그려짐 → 진주 위치(가로 16% · 51% · 87%)에 도착하는 시간에 맞춰 등장 */
+.next.is-play .next-path { stroke-dashoffset: 0; transition: stroke-dashoffset 3.6s linear; }
+.next.is-play .pearl-step i { opacity: 1; transform: none; }
+.next.is-play .step { opacity: 1; transform: none; }
+.next.is-play .pearl-step i, .next.is-play .step { transition-delay: var(--appear, 0s); }
+
+
+/* 등장 후 진주가 천천히 숨 쉬듯 떠 있음 */
+.next.is-idle .pearl-step { animation: pearlFloat 4.6s ease-in-out infinite; }
+.next.is-idle .p2 { animation-delay: -1.5s; }
+.next.is-idle .p3 { animation-delay: -3s; }
+@keyframes pearlFloat { 50% { transform: translateY(calc(-9 * var(--u))); } }
+
+/* ===== Beyond My Colors ===== */
+.beyond-title {
+  left: calc(250 * var(--u)); top: calc(3130 * var(--u));
+  font-size: calc(120 * var(--u));
+  line-height: calc(134 * var(--u));
+  text-box: none;
+  margin-top: calc(-26 * var(--u));
+}
+.beyond-rule {
+  left: calc(250 * var(--u)); top: calc(3392 * var(--u));
+  width: calc(772 * var(--u)); height: 1px;
+  background: rgba(120, 108, 160, .6);
+  transform-origin: left;
+}
+.beyond-rule.rv { transform: scaleX(0); }
+.beyond-rule.rv.is-in { transform: scaleX(1); transition: transform 1.4s cubic-bezier(.22, .8, .25, 1) .2s; }
+.beyond-text {
+  left: calc(250 * var(--u)); top: calc(3427 * var(--u));
+  font-size: calc(32 * var(--u)); font-weight: 600; line-height: calc(50 * var(--u));
+  letter-spacing: calc(-.6 * var(--u)); color: #1d1b2c;
+}
+
+/* ===== 마무리 + 연락처 ===== */
+.end-logo { left: calc(582 * var(--u)); top: calc(4132 * var(--u)); width: calc(770 * var(--u)); height: auto; }
+.end-1, .end-2, .end-label, .end-contact { left: 0; right: 0; text-align: center; white-space: nowrap; }
+.end-1 { top: calc(4412 * var(--u)); font-size: calc(34 * var(--u)); font-weight: 700; letter-spacing: calc(-.6 * var(--u)); color: #17151f; }
+.end-2 { top: calc(4480 * var(--u)); font-size: calc(29 * var(--u)); font-weight: 400; letter-spacing: calc(-.4 * var(--u)); color: #2a2836; }
+.end-rule { left: calc(400 * var(--u)); top: calc(4570 * var(--u)); width: calc(1114 * var(--u)); height: 1px; background: rgba(150, 138, 190, .55); }
+.end-label { top: calc(4610 * var(--u)); font-size: calc(34 * var(--u)); font-weight: 500; color: #9a8cbd; }
+.end-contact {
+  top: calc(4676 * var(--u));
+  font-size: calc(36 * var(--u)); font-weight: 400; color: #23212f;
+}
+.end-contact .sep { margin: 0 calc(26 * var(--u)); }
+.end-contact a { transition: color .3s ease; }
+.end-contact a:hover { color: #8a78b8; }
+
+/* 스크롤 등장 (공통) */
+.rv { opacity: 0; transform: translateY(calc(36 * var(--u))); transition: opacity 1s ease, transform 1.2s cubic-bezier(.22, .8, .25, 1); }
+.rv.is-in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rv, .step, .pearl-step i, .banner-title, .banner-sub { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .next-path { stroke-dashoffset: 0; }
+}

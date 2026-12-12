@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project 04 RE:PAIR — MINE 2026 Design Portfolio</title>
+  <link rel="icon" href="assets/img/logo-mine.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik+Spray+Paint&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Noto+Serif:wght@400&family=Roboto+Mono:wght@300;400;500;700&display=swap" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/works.css" />
+  <link rel="stylesheet" href="css/repair.css" />
+</head>
+<body class="theme-dark repair-page">
+
+  <header class="site-header" id="siteHeader">
+    <a href="index.html" class="header-logo" aria-label="MINE 처음으로"><img src="assets/img/logo-mine.png" alt="mine" /></a>
+    <nav class="header-nav" aria-label="주요 메뉴">
+      <a href="index.html#about-me" class="nav-link">About&nbsp; Me</a>
+      <a href="works.html" class="nav-link is-active">Works</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <!-- 좌표는 상세페이지 시안(가로 641px) 기준 → --k 로 확대 (1920 / 641) -->
+  <main class="canvas detail repair">
+
+    <section class="d-hero">
+      <img class="d-hero-bg" src="assets/onggi/hero-bg.jpg" alt="" />
+      <div class="d-hero-card"><img src="assets/works/thumb-4.png" alt="RE:PAIR 캐릭터 매뉴얼 북" /></div>
+      <img class="d-hero-shell" src="assets/works/shell-4-open.png" alt="" />
+      <p class="d-hero-label d-hero-label--l">Project 04 &nbsp;|</p>
+      <p class="d-hero-label d-hero-label--r">| &nbsp;RE:PAIR</p>
+      <a class="d-back" href="works.html">← Back to Works</a>
+    </section>
+
+    <!-- 보내준 1920px 아트보드 이미지 (검정 배경은 겹쳐도 보이지 않게 밝게 합성) -->
+    <img class="m mw art rvo" style="--x:-41; --y:4897; --w:768.5" src="assets/repair/store.png" alt="골동품 가게 외관과 내부" loading="lazy" />
+    <img class="m mw art rvo" style="--x:5; --y:7607; --w:641.5" src="assets/repair/logo.png" alt="RE:PAIR 로고" loading="lazy" />
+    <img class="m mw art rvo" style="--x:15; --y:4401; --w:641.0" src="assets/repair/proportions.png" alt="캐릭터 비율 — 핀과 오티스" loading="lazy" />
+    <img class="m mw art rvo" style="--x:-5; --y:301; --w:640.0" src="assets/repair/intro.png" alt="RE:PAIR 로고와 오티스, 핀" />
+    <img class="m mw art rvo" style="--x:0; --y:1618; --w:641.0" src="assets/repair/props.png" alt="골동품 카메라와 찻잔, 찻주전자 소품" loading="lazy" />
+    <img class="m mw art rvo" style="--x:0; --y:2417; --w:641.0" src="assets/repair/otis-turnaround.png" alt="오티스 턴어라운드" loading="lazy" />
+    <img class="m mw art rvo" style="--x:17; --y:2816; --w:641.5" src="assets/repair/otis-expression.png" alt="오티스 표정과 동작" loading="lazy" />
+    <img class="m mw art rvo" style="--x:36; --y:1998; --w:640.0" src="assets/repair/otis-profile.png" alt="작업대에서 카메라를 고치는 오티스" loading="lazy" />
+    <img class="m mw art rvo" style="--x:0; --y:1224; --w:641.0" src="assets/repair/background.png" alt="램프를 고치는 오티스와 핀" loading="lazy" />
+    <img class="m mw art rvo" style="--x:-3; --y:3567; --w:642.0" src="assets/repair/finn-turnaround.png" alt="핀 턴어라운드" loading="lazy" />
+    <img class="m mw art rvo" style="--x:0; --y:3928; --w:641.0" src="assets/repair/finn-expression.png" alt="핀 표정과 동작" loading="lazy" />
+    <img class="m mw art rvo" style="--x:-1; --y:3215; --w:641.0" src="assets/repair/finn-profile.png" alt="날개를 펼친 핀" loading="lazy" />
+
+    <!-- 애니메이션 예고편 -->
+    <div class="m mw d-film rp-film" style="--x:33; --y:625; --w:574; height: calc(323 * var(--k))">
+      <video src="assets/repair/trailer.mp4" poster="assets/repair/trailer-poster.jpg" muted playsinline preload="metadata" controls controlslist="nodownload"></video>
+      <button class="d-film-sound" type="button">🔈 소리 켜기</button>
+    </div>
+    <p class="m meta-title" style="--y:967.5; --x:33;">ANIMATION TRAILER</p>
+    <span class="m meta-rule" style="--x:33; --y:984"></span>
+    <dl class="m meta" style="--x:33; --y:997"><dt>PROJECT TYPE</dt><dd>팀 프로젝트</dd></dl>
+    <dl class="m meta" style="--x:165; --y:997"><dt>ROLE</dt><dd>세계관 기획<span>·</span>캐릭터 디자인<br /><span class="lead">·</span>영상 제작<span>·</span>AR 콘텐츠 제작</dd></dl>
+    <dl class="m meta" style="--x:403; --y:997"><dt>TOOLS</dt><dd class="tools"><img src="assets/icons/chatgpt-white.svg" alt="ChatGPT"/><img src="assets/icons/pr.svg" alt="Premiere Pro"/><img src="assets/icons/kling-white.svg" alt="Kling AI"/></dd></dl>
+    <p class="m label rvo mc" style="--y:1131;">Background</p>
+    <p class="m title rvo mc" style="--y:1168;">오래된 물건에 남겨진 기억과 이야기</p>
+    <p class="m para rvo mc" style="--y:1222.5;">시간이 지나고 기능을 잃은 물건은 쉽게 잊히거나 버려지지만,<br />그 안에는 누군가의 소중한 기억과 이야기가 남아 있다.<br />오래된 물건을 수리하는 골동품 가게를 배경으로,<br />물건의 가치를 되살리고 그 안에 담긴 기억을 회복하는 이야기를 애니메이션 콘텐츠로 기획하였다.</p>
+    <p class="m label rvo mc" style="--y:1618.5;">Concept</p>
+    <p class="m title rvo mc" style="--y:1656;">지치고 힘든 마음을 ‘물건’을 통해 공감하고 위로하는 판타지</p>
+    <p class="m para rvo mc" style="--y:1704;">골동품 가게를 운영하는 할아버지와 까마귀를 중심으로,<br />오래된 물건이 수리를 통해 다시 빛을 되찾는 세계관을 구성하였다.<br />빈티지한 공간과 따뜻한 색감, 금빛으로 변화하는 시각적 연출을 통해 물건의 회복과 기억의 소중함을 표현하였다.</p>
+    <p class="m label2 rvo mc" style="--y:2004;">Character</p>
+    <p class="m ch-name rvo" style="--x:50.5; --y:2103.5">OTIS<span>오티스</span></p>
+    <span class="m ch-rule rvo" style="--x:50.5; --y:2129.5"></span>
+    <p class="m ch-sub rvo" style="--y:2148.5; --x:50.5;">무뚝뚝한 골동품가게 주인,&nbsp; 따뜻한 마음으로 수리해드립니다.</p>
+    <p class="m ch-para rvo" style="--y:2189.5; --x:50.5; line-height: calc(15.5 * var(--k));">행동은 까칠하고 무뚝뚝해 보일 수는 있지만, 그 누구보다 더 마음은 다정하고<br />여린 성격의 소유자. 신비한 골동품가게를 운영하고 있고 물건을 통해서<br />사람들의 마음을 수리하며 고쳐주는 신비한 능력을 가지고 있다.</p>
+    <p class="m ch-key rvo" style="--y:2239.5; --x:50.5;">color key</p>
+    <span class="m dot rvo" style="--x:50.5; --y:2254.5; background:#4D3C30"></span>
+    <span class="m dot rvo" style="--x:78.1; --y:2254.5; background:#6D5B4E"></span>
+    <span class="m dot rvo" style="--x:105.7; --y:2254.5; background:#A67144"></span>
+    <span class="m dot rvo" style="--x:133.3; --y:2254.5; background:#E8E1D8"></span>
+    <span class="m dot rvo" style="--x:160.9; --y:2254.5; background:#D19081"></span>
+    <p class="m mc ch-title rvo" style="--y:2457">OTIS</p>
+    <p class="m ch-name rvo" style="--x:60.5; --y:3320">FINN<span>핀</span></p>
+    <span class="m ch-rule rvo" style="--x:60.5; --y:3346"></span>
+    <p class="m ch-sub rvo" style="--y:3365; --x:60.5;">엉뚱하지만 신비하고 특별한 골동품가게의 조력자, 까마귀</p>
+    <p class="m ch-para rvo" style="--y:3406; --x:60.5; line-height: calc(15.5 * var(--k));">낙천적이고 엉뚱해서 의심할 수 있지만 의외로 이성적인 성격이며<br />상대의 마음을 읽을 수 있는 능력 보유자!<br />신비한 골동품 가게를 운영하는 할아버지를 돕는 조력자 핀.</p>
+    <p class="m ch-key rvo" style="--y:3456; --x:60.5;">color key</p>
+    <span class="m dot rvo" style="--x:60.5; --y:3471; background:#1A1A3A"></span>
+    <span class="m dot rvo" style="--x:88.1; --y:3471; background:#4B3F8A"></span>
+    <span class="m dot rvo" style="--x:115.7; --y:3471; background:#E7A6D2"></span>
+    <span class="m dot rvo" style="--x:143.3; --y:3471; background:#FDB901"></span>
+    <span class="m dot rvo" style="--x:170.9; --y:3471; background:#6C4B3D"></span>
+    <p class="m mc ch-title rvo" style="--y:3634">FINN</p>
+    <p class="m label2 rvo mc" style="--y:4394.5;">Character Proportions</p>
+    <p class="m label2 rvo mc" style="--y:4902;">Store Interior Layout</p>
+    <p class="m label2 rvo mc" style="--y:5501;">AR 엽서</p>
+    <div class="m mw d-film rp-film rp-film--v" style="--x:104; --y:5541; --w:433; height: calc(650 * var(--k))">
+      <video src="assets/repair/ar-postcard.mp4" poster="assets/repair/ar-poster.jpg" muted loop playsinline preload="metadata" controls controlslist="nodownload"></video>
+      <button class="d-film-sound" type="button">🔈 소리 켜기</button>
+    </div>
+    <p class="m label2 rvo mc" style="--y:6247.5;">Message</p>
+    <p class="m title title--m rvo mc" style="--y:6289;">골동품 가게의 손님이 되어 이 곳에서 일어나는 일을 직접 겪는 것 같은 짧은 모션<br />애니메이션으로 골동품 가게의 이야기에 흥미를 유발하고자 제작</p>
+    <p class="m label2 rvo mc" style="--y:6486.5;">Still Cut</p>
+    <div class="m mw still rvo" style="--x:-8; --y:6522; --w:158; height: calc(89 * var(--k))"><img src="assets/repair/still-01.jpg" alt="RE:PAIR 예고편 스틸컷 1" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:159; --y:6522; --w:158; height: calc(89 * var(--k))"><img src="assets/repair/still-02.jpg" alt="RE:PAIR 예고편 스틸컷 2" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:326; --y:6522; --w:158; height: calc(89 * var(--k))"><img src="assets/repair/still-03.jpg" alt="RE:PAIR 예고편 스틸컷 3" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:492; --y:6522; --w:158; height: calc(89 * var(--k))"><img src="assets/repair/still-04.jpg" alt="RE:PAIR 예고편 스틸컷 4" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:-8; --y:6620; --w:158; height: calc(89 * var(--k))"><img src="assets/repair/still-05.jpg" alt="RE:PAIR 예고편 스틸컷 5" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:159; --y:6620; --w:158; height: calc(89 * var(--k))"><img src="assets/repair/still-06.jpg" alt="RE:PAIR 예고편 스틸컷 6" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:326; --y:6620; --w:158; height: calc(89 * var(--k))"><img src="assets/repair/still-07.jpg" alt="RE:PAIR 예고편 스틸컷 7" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:492; --y:6620; --w:158; height: calc(89 * var(--k))"><img src="assets/repair/still-08.jpg" alt="RE:PAIR 예고편 스틸컷 8" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:-8; --y:6718; --w:158; height: calc(89 * var(--k))"><img src="assets/repair/still-09.jpg" alt="RE:PAIR 예고편 스틸컷 9" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:159; --y:6718; --w:158; height: calc(89 * var(--k))"><img src="assets/repair/still-10.jpg" alt="RE:PAIR 예고편 스틸컷 10" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:326; --y:6718; --w:158; height: calc(89 * var(--k))"><img src="assets/repair/still-11.jpg" alt="RE:PAIR 예고편 스틸컷 11" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:492; --y:6718; --w:158; height: calc(89 * var(--k))"><img src="assets/repair/still-12.jpg" alt="RE:PAIR 예고편 스틸컷 12" loading="lazy" /></div>
+    <img class="m mw book rvo" style="--x:82; --y:6938; --w:490" src="assets/repair/book-cover.png" alt="RE:PAIR 캐릭터 매뉴얼 북 표지" loading="lazy" />
+    <img class="m mw book rvo" style="--x:82; --y:7280; --w:490" src="assets/repair/book-inside.png" alt="RE:PAIR 캐릭터 매뉴얼 북 내지" loading="lazy" />
+
+    <footer class="site-footer" id="contact">
+      <p class="script">@ MINE — 2026 Design Portfolio</p>
+      <p class="footer-info">
+        <a href="mailto:miiinseo28@gmail.com">miiinseo28@gmail.com</a>
+        <a href="tel:01038539597">010.3853.9597</a>
+        <span>@nn1ns2o0</span>
+      </p>
+    </footer>
+  </main>
+
+  <script src="js/works.js"></script>
+</body>
+</html>

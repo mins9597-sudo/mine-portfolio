@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project 03 MEMORA — MINE 2026 Design Portfolio</title>
+  <link rel="icon" href="assets/img/logo-mine.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@500;600;700&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Nanum+Pen+Script&family=Noto+Serif:wght@400&family=Playfair+Display:wght@500;600&family=Roboto+Mono:wght@300;400;500;700&display=swap" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/works.css" />
+  <link rel="stylesheet" href="css/memora.css" />
+</head>
+<body class="theme-dark memora-page">
+
+  <header class="site-header" id="siteHeader">
+    <a href="index.html" class="header-logo" aria-label="MINE 처음으로"><img src="assets/img/logo-mine.png" alt="mine" /></a>
+    <nav class="header-nav" aria-label="주요 메뉴">
+      <a href="index.html#about-me" class="nav-link">About&nbsp; Me</a>
+      <a href="works.html" class="nav-link is-active">Works</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <!-- 좌표는 상세페이지 시안(가로 711px) 기준 숫자 그대로 → --k 로 화면 크기에 맞춰 확대 -->
+  <main class="canvas detail memora">
+
+    <!-- ===== Hero ===== -->
+    <section class="d-hero">
+      <img class="d-hero-bg" src="assets/onggi/hero-bg.jpg" alt="" />
+      <div class="d-hero-card"><img src="assets/works/thumb-3.png" alt="MEMORA — Holding Memories. 기억을 담다." /></div>
+      <img class="d-hero-shell" src="assets/works/shell-3-open.png" alt="" />
+      <p class="d-hero-label d-hero-label--l">Project 03 &nbsp;|</p>
+      <p class="d-hero-label d-hero-label--r">| &nbsp;MEMORA</p>
+      <a class="d-back" href="works.html">← Back to Works</a>
+    </section>
+
+    <!-- 리본 장식 (흰 배경과 곱하기 합성) -->
+    <img class="m mw ribbon" style="--x:334; --y:344; --w:372; transform:rotate(0deg); opacity:0.55" src="assets/memora/ribbon-b.webp" alt="" />
+    <img class="m mw ribbon" style="--x:0; --y:1109; --w:711; transform:rotate(0deg); opacity:0.55" src="assets/memora/ribbon-a.webp" alt="" />
+    <img class="m mw ribbon" style="--x:510; --y:1051; --w:306.7; transform:rotate(6deg) scaleX(-1); opacity:0.7" src="assets/memora/ribbon-b.webp" alt="" />
+    <img class="m mw ribbon" style="--x:545; --y:3500; --w:230; transform:rotate(70deg); opacity:0.5" src="assets/memora/ribbon-b.webp" alt="" />
+    <img class="m mw ribbon" style="--x:40; --y:3990; --w:420; transform:rotate(-10deg); opacity:0.5" src="assets/memora/ribbon-a.webp" alt="" />
+    <img class="m mw ribbon" style="--x:300; --y:4640; --w:300; transform:rotate(-10deg) scaleX(-1); opacity:0.5" src="assets/memora/ribbon-b.webp" alt="" />
+    <img class="m mw ribbon" style="--x:-230; --y:5330; --w:450; transform:rotate(75deg) scaleX(-1); opacity:0.5" src="assets/memora/ribbon-a.webp" alt="" />
+    <img class="m mw ribbon" style="--x:470; --y:5880; --w:280; transform:rotate(-60deg); opacity:0.5" src="assets/memora/ribbon-b.webp" alt="" />
+    <img class="m mw goal-bg" style="--x:0; --y:2105; --w:711;" src="assets/memora/goal-bg.jpg" alt="" />
+
+    <!-- ===== 로고 ===== -->
+    <img class="m mw rvo logo-o" style="--x:274.4; --y:430.4; --w:159;" src="assets/memora/memora-mark.svg" alt="MEMORA 로고" />
+    <p class="m mc wordmark rvo" style="--y:582; --fw:114">MEMORA</p>
+    <p class="m tagline rvo mc" style="--y:614.5;">Holding Memories. <span class="hand">기억을 담다.</span></p>
+
+    <!-- ===== 브랜드 홍보 영상 ===== -->
+    <div class="m mw d-film memora-film" style="--x:37; --y:686; --w:638; height: calc(359 * var(--k))">
+      <video src="assets/memora/brand-film.mp4" poster="assets/memora/film-poster.jpg" muted playsinline preload="metadata" controls controlslist="nodownload"></video>
+      <button class="d-film-sound" type="button">🔈 소리 켜기</button>
+    </div>
+    <p class="m meta-title" style="--y:1067; --x:37;">BRAND PROMOTION VIDEO</p>
+    <span class="m meta-rule" style="--x:37; --y:1086"></span>
+    <dl class="m meta" style="--x:37; --y:1095"><dt>PROJECT TYPE</dt><dd>개인 프로젝트</dd></dl>
+    <dl class="m meta" style="--x:184; --y:1095"><dt>ROLE</dt><dd>브랜드 기획<span>·</span>제품 디자인<span>·</span>영상 제작</dd></dl>
+    <dl class="m meta" style="--x:493; --y:1095"><dt>TOOLS</dt><dd class="tools"><img src="assets/icons/chatgpt.svg" alt="ChatGPT"/><img src="assets/icons/kling.svg" alt="Kling AI"/><img src="assets/icons/pr.svg" alt="Premiere Pro"/><img src="assets/icons/figma.svg" alt="Figma"/></dd></dl>
+
+    <!-- ===== 브랜드 네이밍 ===== -->
+    <p class="m mc title-big rvo" style="--y:1288; --fw:178">MEMORA</p>
+    <p class="m quote rvo mc" style="--y:1328;">“기억을 의미하는 memory에서 확장된 이름으로,</p>
+    <p class="m quote rvo mc" style="--y:1345;">개인의 기억이 형태와 감성으로 이어지는 과정을 담고 있다.”</p>
+    <p class="m slogan rvo mc" style="--y:1438;">Holding Memories. <span class="hand">기억을 담다.</span></p>
+    <p class="m quote rvo mc" style="--y:1480;">“기억을 간직하는 행위를 의미하며,</p>
+    <p class="m quote rvo mc" style="--y:1497;">주얼리를 통해 기억을 지속적으로 보유하고 경험할 수 있도록 하는 브랜드의 가치를 전달한다.”</p>
+
+    <!-- ===== Background ===== -->
+    <p class="m label rvo mc" style="--y:1686;">Background</p>
+    <p class="m title rvo mc" style="--y:1722;">쉽게 버려지는 포장지, 쉽게 버릴 수 없는 기억</p>
+    <p class="m para rvo mc" style="--y:1776;">일회성으로 소비되는 포장재를 기억과 감정을 담은 소재로 인식하고,<br />이를 새로운 형태로 재해석하는 데서 출발하였다.<br />특히 개인의 기억이 담긴 포장재를 기반으로,<br />감정이 반영된 오브제를 만들어 낼 가능성에 주목하였다.</p>
+    <div class="m band" style="--y:1883; height: calc(105 * var(--k))"></div>
+    <img class="m mw rvo photo" style="--x:50; --y:1856; --w:294;" src="assets/memora/bg-photo-1.jpg" alt="포장 상자 속 한지와 분홍 리본" />
+    <img class="m mw rvo photo" style="--x:356; --y:1856; --w:294;" src="assets/memora/bg-photo-2.jpg" alt="리본과 함께 접힌 한지 오브제" />
+
+    <!-- ===== Goal / Values ===== -->
+    <p class="m label rvo mc" style="--y:2186;">Goal</p>
+    <p class="m para rvo mc" style="--y:2222;">기억이 담긴 소재를 주얼리로 재구성하여, 개인의 기억을 지속 가능한 형태로 남기는 것을 목적으로 한다.</p>
+    <p class="m para rvo mc" style="--y:2266;">또한 사용자의 기억이 직접 반영되는 맞춤형 제작 방식을 통해,<br />제품이 아닌 경험 중심의 업사이클링 브랜드를 제안하고자 한다.</p>
+    <p class="m label rvo mc" style="--y:2384;">Values</p>
+    <p class="m value-t rvo mc" style="--y:2421;">기억</p>
+    <p class="m value-d rvo mc" style="--y:2440;">포장재에 담긴 개인의 기억과 순간을 디자인의 출발점으로 삼는다.</p>
+    <p class="m value-t rvo mc" style="--y:2479;">감성 소재</p>
+    <p class="m value-d rvo mc" style="--y:2498;">단순한 재료가 아닌, 감정이 축적된 소재를 활용하여 의미 있는 결과물을 만든다.</p>
+    <p class="m value-t rvo mc" style="--y:2537;">참여형 경험</p>
+    <p class="m value-d rvo mc" style="--y:2556;">사용자가 직접 기억을 전달하고, 그 기억이 형태로 완성되는 참여형 제작 방식을 지향한다.</p>
+    <p class="m value-t rvo mc" style="--y:2595;">지속 가능성</p>
+    <p class="m value-d rvo mc" style="--y:2614;">폐기되는 포장재를 재해석하여 환경적 가치와 디자인 가치를 동시에 추구한다.</p>
+
+    <!-- ===== Target ===== -->
+    <p class="m label rvo mc" style="--y:2719;">Target</p>
+    <div class="m mw pill pill--main rvo" style="--x:98; --y:2747; --w:514; height: calc(37 * var(--k))"><span>감성적 가치와 개인의 경험을 중요하게 생각하며, 의미 있는 소비를 지향하는 사람</span></div>
+    <div class="m mw pill rvo" style="--x:158; --y:2802; --w:176; height: calc(36 * var(--k))"><span>물건의 ‘스토리’를 중요하게 여김</span></div>
+    <div class="m mw pill rvo" style="--x:450; --y:2802; --w:180; height: calc(36 * var(--k))"><span>업사이클링 및 지속가능성에 관심</span></div>
+    <div class="m mw pill rvo" style="--x:82; --y:2854; --w:164; height: calc(36 * var(--k))"><span>선물, 기념일을 중요하게 생각</span></div>
+    <div class="m mw pill rvo" style="--x:293; --y:2854; --w:239; height: calc(36 * var(--k))"><span>단순한 액세서리보다 의미 있는 오브제를 선호</span></div>
+
+    <!-- ===== Logo ===== -->
+    <p class="m label rvo mc" style="--y:3026;">Logo</p>
+    <img class="u rvo" style="--ux:420; --uy:8267.8; --uw:362" src="assets/memora/logo-grid.svg" alt="" />
+    <img class="u rvo" style="--ux:462; --uy:8312.8; --uw:292" src="assets/memora/memora-mark.svg" alt="MEMORA 심볼 — 그리드" />
+    <p class="u lg-cap lg-cap--c rvo" style="--ux:582; --uy:8599.8;">리본이 원을 가로지르는 형태를 통해<br />기억이 새로운 가치의 주얼리로 재탄생하는 과정을 표현</p>
+    <span class="u lg-line lg-line--v" style="--ux:959.5; --uy:8253.8;"></span>
+    <img class="u rvo" style="--ux:1068; --uy:8280.8; --uw:193" src="assets/memora/memora-ring.svg" alt="원 — 기억을 담는 구조" />
+    <p class="u lg-cap lg-cap--r rvo" style="--ux:1367; --uy:8315.8;">시간이 지나도<br />사라지지 않는 기억,<br />기억을 담는 구조를 의미</p>
+    <span class="u lg-line lg-line--h" style="--ux:996; --uy:8507.3;"></span>
+    <img class="u rvo" style="--ux:1021; --uy:8564.8; --uw:288" src="assets/memora/memora-ribbon.svg" alt="리본 — 이어지는 기억" />
+    <p class="u lg-cap lg-cap--r rvo" style="--ux:1367; --uy:8557.8;">기억이 시간 속에서<br />이어지는 과정</p>
+
+    <!-- ===== Color ===== -->
+    <p class="m label rvo mc" style="--y:3331;">Color</p>
+    <div class="m mw swatch rvo" style="--x:98; --y:3363; --w:157; height: calc(141 * var(--k)); background:#D3A49E"><span># D3A49E</span></div>
+    <div class="m mw swatch rvo" style="--x:260; --y:3363; --w:101; height: calc(141 * var(--k)); background:#6C5F4E"><span># 6C5F4E</span></div>
+    <div class="m mw swatch rvo swatch--light" style="--x:366; --y:3363; --w:265; height: calc(41 * var(--k)); background:#E4D6C2"><span># E4D6C2</span></div>
+    <div class="m mw swatch rvo swatch--light" style="--x:366; --y:3409; --w:265; height: calc(41 * var(--k)); background:#C7B69C"><span># C7B69C</span></div>
+    <div class="m mw swatch rvo swatch--light" style="--x:366; --y:3455; --w:265; height: calc(49 * var(--k)); background:#F4F0E7"><span># F4F0E7</span></div>
+    <p class="m para rvo mc" style="--y:3546;">따뜻한 베이지 계열을 중심으로, 낮은 채도의 부드러운 색감을 활용하여<br />기억의 잔잔함과 감성을 시각적으로 전달한다.</p>
+
+    <!-- ===== WEB ===== -->
+    <p class="m label rvo mc" style="--y:3702;">WEB</p>
+    <p class="m w-head rvo" style="--y:3761; --x:60;">선물에 담긴 기억이</p>
+    <p class="m w-head rvo" style="--y:3791; --x:60;"><b>주얼리로 이어지는 여정</b>을 소개합니다.</p>
+    <p class="m w-tag rvo" style="--y:3783; --x:494;">Process</p>
+    <p class="m w-tag rvo" style="--y:3863; --x:341;">Story</p>
+    <div class="m mw page rvo" style="--x:494; --y:3795; --w:174; height: calc(384.61 * var(--k))"><img src="assets/memora/page-process.jpg" alt="MEMORA 웹 — Process 페이지 전체" loading="lazy" /></div>
+    <div class="m mw page rvo" style="--x:341; --y:3877; --w:145.4; height: calc(238.17 * var(--k))"><img src="assets/memora/page-home.jpg" alt="MEMORA 웹 — 메인(Story) 페이지 전체" loading="lazy" /></div>
+    <img class="m mw rvo mock" style="--x:44; --y:3826; --w:291.0; height:auto" src="assets/memora/mock-home.webp" alt="MEMORA 메인 홈 화면 목업" />
+    <p class="m w-head rvo" style="--y:4355; --x:341;">소중한 기억과 이야기를 보내</p>
+    <p class="m w-head rvo" style="--y:4385; --x:341;"><b>나만의 주얼리를 의뢰</b>할 수 있습니다.</p>
+    <p class="m w-tag w-tag--r rvo mc" style="--y:4420; left:auto; right: calc(54 * var(--k));">Order</p>
+    <div class="m mw page rvo" style="--x:59; --y:4266; --w:262.6; height: calc(701.77 * var(--k))"><img src="assets/memora/page-order.jpg" alt="MEMORA 웹 — Order 페이지 전체" loading="lazy" /></div>
+    <img class="m mw rvo mock" style="--x:262; --y:4434; --w:399.6; height:auto" src="assets/memora/mock-order.webp" alt="MEMORA 주문 화면 목업" />
+    <p class="m w-head w-head--r rvo mc" style="--y:5110; left:auto; right: calc(351 * var(--k));">기억의 시작과 결과물을</p>
+    <p class="m w-head w-head--r rvo mc" style="--y:5140; left:auto; right: calc(351 * var(--k));"><b>함께 보관하는 기록 공간</b>입니다.</p>
+    <p class="m w-tag rvo" style="--y:5174; --x:66;">archive</p>
+    <img class="m mw rvo mock" style="--x:43; --y:5190; --w:347.4; height:auto" src="assets/memora/mock-archive.webp" alt="MEMORA 기록 화면 목업" />
+    <div class="m mw page rvo" style="--x:372; --y:5084; --w:262.4; height: calc(432.41 * var(--k))"><img src="assets/memora/page-archive.jpg" alt="MEMORA 웹 — Archive 페이지 전체" loading="lazy" /></div>
+    <div class="m mw page rvo" style="--x:59; --y:5632; --w:263.4; height: calc(454.78 * var(--k))"><img src="assets/memora/page-collection.jpg" alt="MEMORA 웹 — Collection 페이지 전체" loading="lazy" /></div>
+    <p class="m w-head rvo" style="--y:5725; --x:333;">기억의 흔적을 담아</p>
+    <p class="m w-head rvo" style="--y:5752; --x:333;"><b>완성된 다양한 주얼리</b>를 만나볼 수 있습니다.</p>
+    <img class="m mw rvo mock" style="--x:282; --y:5780; --w:340.6; height:auto" src="assets/memora/mock-collection.webp" alt="MEMORA 컬렉션 화면 목업" />
+
+    <!-- ===== Still Cut ===== -->
+    <div class="m stills-band" style="--y:6258; height: calc(384 * var(--k))"></div>
+    <div class="m mw still rvo" style="--x:-13; --y:6305; --w:176; height: calc(91 * var(--k))"><img src="assets/memora/still-01.jpg" alt="브랜드 영상 스틸컷 1" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:173; --y:6305; --w:176; height: calc(91 * var(--k))"><img src="assets/memora/still-02.jpg" alt="브랜드 영상 스틸컷 2" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:359; --y:6305; --w:176; height: calc(91 * var(--k))"><img src="assets/memora/still-03.jpg" alt="브랜드 영상 스틸컷 3" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:545; --y:6305; --w:176; height: calc(91 * var(--k))"><img src="assets/memora/still-04.jpg" alt="브랜드 영상 스틸컷 4" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:-13; --y:6405; --w:176; height: calc(91 * var(--k))"><img src="assets/memora/still-05.jpg" alt="브랜드 영상 스틸컷 5" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:173; --y:6405; --w:176; height: calc(91 * var(--k))"><img src="assets/memora/still-06.jpg" alt="브랜드 영상 스틸컷 6" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:359; --y:6405; --w:176; height: calc(91 * var(--k))"><img src="assets/memora/still-07.jpg" alt="브랜드 영상 스틸컷 7" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:545; --y:6405; --w:176; height: calc(91 * var(--k))"><img src="assets/memora/still-08.jpg" alt="브랜드 영상 스틸컷 8" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:-13; --y:6505; --w:176; height: calc(91 * var(--k))"><img src="assets/memora/still-09.jpg" alt="브랜드 영상 스틸컷 9" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:173; --y:6505; --w:176; height: calc(91 * var(--k))"><img src="assets/memora/still-10.jpg" alt="브랜드 영상 스틸컷 10" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:359; --y:6505; --w:176; height: calc(91 * var(--k))"><img src="assets/memora/still-11.jpg" alt="브랜드 영상 스틸컷 11" loading="lazy" /></div>
+    <div class="m mw still rvo" style="--x:545; --y:6505; --w:176; height: calc(91 * var(--k))"><img src="assets/memora/still-12.jpg" alt="브랜드 영상 스틸컷 12" loading="lazy" /></div>
+
+    <!-- ===== 끝 로고 ===== -->
+    <img class="m mw rvo logo-o" style="--x:285.3; --y:6760.6; --w:131.6;" src="assets/memora/memora-mark.svg" alt="MEMORA 로고" />
+    <p class="m mc wordmark rvo" style="--y:6892; --fw:113">MEMORA</p>
+    <p class="m tagline tagline--s rvo mc" style="--y:6918.5;">Holding Memories. <span class="hand">기억을 담다.</span></p>
+
+    <!-- ===== Shorts ===== -->
+    <p class="m w-tag rvo mc" style="--y:7100;">Shorts</p>
+    <div class="m mw d-film memora-film memora-film--v" style="--x:155; --y:7129; --w:400; height: calc(711 * var(--k))">
+      <video src="assets/memora/shorts.mp4" poster="assets/memora/shorts-poster.jpg" muted loop playsinline preload="metadata" controls controlslist="nodownload"></video>
+      <button class="d-film-sound" type="button">🔈 소리 켜기</button>
+    </div>
+
+    <footer class="site-footer" id="contact">
+      <p class="script">@ MINE — 2026 Design Portfolio</p>
+      <p class="footer-info">
+        <a href="mailto:miiinseo28@gmail.com">miiinseo28@gmail.com</a>
+        <a href="tel:01038539597">010.3853.9597</a>
+        <span>@nn1ns2o0</span>
+      </p>
+    </footer>
+  </main>
+
+  <script src="js/works.js"></script>
+</body>
+</html>

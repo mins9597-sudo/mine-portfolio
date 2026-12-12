@@ -1,0 +1,67 @@
+/* =========================================================
+   Project 04 RE:PAIR 상세 페이지
+   좌표·크기 숫자는 상세페이지 시안(가로 641px) 기준 → --k 로 확대 (1920 / 641)
+   ========================================================= */
+.repair {
+  --k: calc(var(--u) * 2.995320);
+  height: calc(8000 * var(--k));
+  background: #000;
+  overflow: hidden;
+}
+body.repair-page { background: #000; }
+
+.repair .m { position: absolute; left: calc(var(--x, 0) * var(--k)); top: calc(var(--y) * var(--k)); z-index: 1; }
+.repair .mw { width: calc(var(--w) * var(--k)); }
+.repair img.mw { height: auto; display: block; max-width: none; }
+.repair .mc { left: 0; right: 0; text-align: center; }
+.repair p.m { margin: 0; transform: translateY(-50%); white-space: nowrap; line-height: 1.35; }
+
+.rvo { opacity: 0; transition: opacity 1.1s ease; }
+.rvo.is-in { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .rvo { opacity: 1; } }
+
+.repair .d-hero { height: calc(325 * var(--k)); z-index: 3; }
+.repair .d-hero::after { display: none; }
+
+/* 1920px 아트보드 — 검정 배경끼리 겹쳐도 그림이 가려지지 않게 '밝게' 합성 */
+.repair .art { z-index: 0; mix-blend-mode: lighten; pointer-events: none; user-select: none; }
+
+/* 영상 */
+.rp-film { background: #000; }
+.rp-film video { width: 100%; height: 100%; object-fit: cover; display: block; background: #000; }
+.repair .d-film-sound { right: calc(9 * var(--k)); bottom: calc(9 * var(--k)); font-size: calc(7 * var(--k)); padding: calc(5 * var(--k)) calc(9 * var(--k)); }
+
+/* 프로젝트 정보 */
+.repair .meta-title { font-family: var(--font-mono); font-size: calc(13 * var(--k)); color: #d1b78a; letter-spacing: calc(.5 * var(--k)); }
+.repair .meta-rule { width: calc(574 * var(--k)); height: 1px; background: #4a4136; }
+.repair .meta { margin: 0; }
+.repair .meta dt { font-family: var(--font-mono); font-weight: 700; font-size: calc(8.6 * var(--k)); color: #cfb98a; letter-spacing: calc(.3 * var(--k)); }
+.repair .meta dd { margin: calc(12 * var(--k)) 0 0; font-family: var(--font-mono); font-size: calc(10.8 * var(--k)); line-height: calc(16.5 * var(--k)); color: #cfb98a; white-space: nowrap; letter-spacing: calc(.4 * var(--k)); }
+.repair .meta dd span { margin: 0 calc(7 * var(--k)); }
+.repair .meta dd span.lead { margin-left: 0; }
+.repair .meta .tools { display: flex; align-items: center; gap: calc(13.5 * var(--k)); margin-top: calc(9 * var(--k)); }
+.repair .meta .tools img { width: calc(20 * var(--k)); height: calc(20 * var(--k)); display: block; }
+
+/* 섹션 텍스트 */
+.repair .label { font-family: var(--font-mono); font-size: calc(10.8 * var(--k)); color: #8d775f; letter-spacing: calc(.3 * var(--k)); }
+.repair .label2 { font-family: "Pretendard Variable", Pretendard, sans-serif; font-weight: 600; font-size: calc(12.6 * var(--k)); color: #c2ac94; }
+.repair .title { font-size: calc(13.6 * var(--k)); font-weight: 700; color: #dec08b; letter-spacing: calc(-.2 * var(--k)); }
+.repair .title--m { font-size: calc(12.3 * var(--k)); font-weight: 600; color: #d6bb8b; line-height: calc(16.2 * var(--k)); }
+.repair .para { font-size: calc(11.6 * var(--k)); line-height: calc(16 * var(--k)); color: #c2ad87; }
+
+/* 캐릭터 소개 */
+.repair .ch-name { margin: 0; transform: translateY(-50%); white-space: nowrap; font-family: "Rubik Spray Paint", "Pretendard Variable", sans-serif; font-size: calc(33 * var(--k)); line-height: 1; color: #fef4e7; }
+.repair .ch-name span { font-family: "Pretendard Variable", Pretendard, sans-serif; font-size: calc(15 * var(--k)); font-weight: 500; margin-left: calc(6 * var(--k)); color: #fff; vertical-align: calc(-2 * var(--k)); }
+.repair .ch-title { font-family: "Rubik Spray Paint", "Pretendard Variable", sans-serif; font-size: calc(33 * var(--k)); line-height: 1; color: #fef4e7; }
+.repair .ch-rule { width: calc(260 * var(--k)); border-top: calc(.8 * var(--k)) dotted #6d5a3d; }
+.repair .ch-sub { font-size: calc(10.2 * var(--k)); font-weight: 700; color: #ebe5de; }
+.repair .ch-para { font-size: calc(8.9 * var(--k)); color: #ccc6c0; }
+.repair .ch-key { font-size: calc(7.6 * var(--k)); color: #c2c2c2; }
+.repair .dot { width: calc(33.6 * var(--k)); height: calc(33.6 * var(--k)); border-radius: 50%; box-shadow: 0 0 0 calc(.5 * var(--k)) rgba(0,0,0,.5); }
+
+/* 스틸컷 · 매뉴얼 북 */
+.repair .still { overflow: hidden; }
+.repair .still img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .9s cubic-bezier(.22,.8,.25,1); }
+.repair .still:hover img { transform: scale(1.05); }
+
+.repair .site-footer { top: calc(7940 * var(--k)); height: calc(60 * var(--k)); }
