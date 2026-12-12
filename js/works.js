@@ -44,19 +44,6 @@
     })
   );
 
-  /* 아직 상세페이지가 없는 작품 */
-  const toast = document.createElement("div");
-  toast.className = "toast"; toast.textContent = "상세 페이지 준비 중입니다";
-  document.body.appendChild(toast);
-  let tt;
-  document.querySelectorAll(".project.is-soon").forEach((p) =>
-    p.addEventListener("click", (e) => {
-      e.preventDefault();
-      toast.classList.add("is-show"); clearTimeout(tt);
-      tt = setTimeout(() => toast.classList.remove("is-show"), 1800);
-    })
-  );
-
   /* 터치 기기 : 첫 탭에 조개가 열리고, 두 번째 탭에 이동 */
   if (window.matchMedia("(hover: none)").matches) {
     document.querySelectorAll(".project").forEach((p) =>
