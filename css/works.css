@@ -219,8 +219,9 @@ img.abs { display: block; height: auto; }
   font-size: calc(38 * var(--u)); letter-spacing: calc(3 * var(--u));
   color: #f3f1f8; white-space: nowrap;
 }
-.d-hero-label--l { left: calc(240 * var(--u)); }
-.d-hero-label--r { left: calc(1513 * var(--u)); }
+/* 왼쪽 글자는 오른쪽 끝을 카드 왼쪽(534)에서 44 떨어진 곳에 맞춤 → 폰트 폭이 달라도 카드와 겹치지 않음 */
+.d-hero-label--l { left: auto; right: calc((1920 - 490) * var(--u)); text-align: right; }
+.d-hero-label--r { left: calc(1514 * var(--u)); }
 .d-back {
   right: calc(140 * var(--u)); top: calc(880 * var(--u));
   font-family: var(--font-mono); font-size: calc(33 * var(--u));
